@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">To Do List</string>
+    <string name="mis_tareas">Mis Tareas</string>
+    <string name="nueva_tarea">Nueva Tarea</string>
+    <string name="editar_tarea">Editar Tarea</string>
+    <string name="pendientes">Pendientes</string>
+    <string name="completadas">Completadas</string>
+    <string name="todas">Todas</string>
+    <string name="pendiente">Pendiente</string>
+    <string name="completada">Completada</string>
+    <string name="titulo">Título</string>
+    <string name="descripcion">Descripción</string>
+    <string name="prioridad">Prioridad</string>
+    <string name="alta">Alta</string>
+    <string name="media">Media</string>
+    <string name="baja">Baja</string>
+    <string name="fecha_limite">Fecha Límite</string>
+    <string name="guardar_tarea">Guardar Tarea</string>
+    <string name="guardando">Guardando…</string>
+    <string name="titulo_obligatorio">El título es obligatorio</string>
+    <string name="no_tareas">No tienes tareas. Pulsa + para crear una nueva.</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="fecha_formato">dd/MM/yyyy</string>
+</resources>
